@@ -1,5 +1,5 @@
 # Modified files
-`
+```php
 .gitignore
 app/
 app/AppKernel.php
@@ -63,5 +63,5 @@ themes/classic/templates/catalog/product.tpl
 themes/classic/templates/checkout/
 themes/classic/templates/checkout/_partials/
 themes/classic/templates/checkout/_partials/cart-detailed-product-line.tpl
-`
+```
 
